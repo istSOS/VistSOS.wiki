@@ -4,7 +4,7 @@ The VistSOS data visualization tool will allow users to configure and customize 
 
 In the following diagram it is possible to visualize the main VistSOS components and the relations among them:
 
-![VistSOS component diagram](https://github.com/istSOS/VistSOS/blob/master/media/vistsos-diagram-transparent.png)
+![VistSOS component diagram](https://github.com/felipe07/VistSOS-1/blob/master/media/vistsos-diagram-transparent.png)
 
 ## How to use it
 
@@ -76,6 +76,8 @@ Common parameters for all charts:
 | width	     | Total width of the chart.             | String.                                            | No        |
 | height     | Total height of the chart.            | String.	                                          | No        |
 | divId	     | Id of the div containing the chart.   | String representing the id of div.	          | Yes       |
+| user     | User name if authentication is requiered.            | String.	                          | No        |
+| password	     | Password if authentication is requiered.   | String.	          | No       |
 
 Specific parameters for histogram chart:
 
@@ -94,7 +96,7 @@ Specific parameters for cumulative histogram chart:
 
 Line and Multi-series chart:
 
-![Line chart](https://github.com/istSOS/VistSOS/blob/master/media/line-chart.png)
+![Line chart](https://github.com/felipe07/VistSOS-1/blob/master/media/line-chart.png)
 
 ```html
 <div id="f2a24b61">
@@ -113,7 +115,7 @@ Line and Multi-series chart:
 </div>
 ```
 
-![Multi-series chart](https://github.com/istSOS/VistSOS/blob/master/media/multiseries-chart.png)
+![Multi-series chart](https://github.com/felipe07/VistSOS-1/blob/master/media/multiseries-chart.png)
 
 ```html
 <div id="f2a24b61">
@@ -135,7 +137,7 @@ Note: The difference between line and multi-series chart is the list of procedur
 
 Multi-variable chart:
 
-![Multi-variable chart](https://github.com/istSOS/VistSOS/blob/master/media/multivariable-chart.png)
+![Multi-variable chart](https://github.com/felipe07/VistSOS-1/blob/master/media/multivariable-chart.png)
 
 ```html
 <div id="f2a24b63">
@@ -156,7 +158,7 @@ Multi-variable chart:
 
 Overview-detail chart:
 
-![Overview-detail chart](https://github.com/istSOS/VistSOS/blob/master/media/overview-detail-chart.png)
+![Overview-detail chart](https://github.com/felipe07/VistSOS-1/blob/master/media/overview-detail-chart.png)
 
 ```html
 <div id="f2a24b64">
@@ -177,7 +179,7 @@ Overview-detail chart:
 
 Single bar histogram chart
 
-![Single bar histogram chart](https://github.com/istSOS/VistSOS/blob/master/media/single-bar-histogram-chart.png)
+![Single bar histogram chart](https://github.com/felipe07/VistSOS-1/blob/master/media/single-bar-histogram-chart.png)
 
 ```html
 <div id="f2a24b65">
@@ -203,7 +205,7 @@ Note: In the single bar histogram in example two parameters (color and color2) a
 
 Multiple bar histogram chart
 
-![Multiple bar histogram chart chart](https://github.com/istSOS/VistSOS/blob/master/media/multiple-bar-histogram-chart.png)
+![Multiple bar histogram chart chart](https://github.com/felipe07/VistSOS-1/blob/master/media/multiple-bar-histogram-chart.png)
 
 ```html
 <div id="f2a24b62">
@@ -224,8 +226,31 @@ Multiple bar histogram chart
 </div>
 ```
 
+## Authentication
+
+If authentication is requiered by the istSOS REST API you can add the username and password parameters:
+
+```html
+<div id="f2a24b61">
+    <istsos-chart type="line"
+     server="http://istsos.org/istsos"
+     service="demo"
+     offering="BELLINZONA"
+     procedures="BELLINZONA"
+     property="air-temperature"
+     from="2014-05-07T00:00"
+     until="2014-05-08T00:00"
+     width="500"
+     height="250"
+     user="visitor"
+     password="Xajhysy1298"
+     divId="f2a24b61">
+    </istsos-chart>
+</div>
+```
+
 ## Related links
 
-* [VistSOS showcase](http://131.175.143.71/vistsos/test/showcase/#line)
-* [VistSOS backlog](https://github.com/istSOS/VistSOS/wiki/backlog)
+* [VistSOS showcase](http://18.194.19.26/VistSOS-1/test/showcase/)
+* [VistSOS backlog](https://github.com/felipe07/VistSOS-1/wiki/backlog)
 * [istSOS documentation](http://istsos.org/en/latest/doc/)
